@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharaneesh R C | Professional Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{
+  background:#020617;
+  color:#e5e7eb;
+  overflow-x:hidden;
+}
+
+/* ===== Animated Gradient Background ===== */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:linear-gradient(270deg,#38bdf8,#6366f1,#22c55e,#38bdf8);
+  background-size:800% 800%;
+  animation:gradientMove 18s ease infinite;
+  opacity:.15;
+  z-index:-1;
+}
+@keyframes gradientMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* ===== Navbar ===== */
+header{
+  position:sticky;top:0;z-index:100;
+  backdrop-filter:blur(12px);
+  background:rgba(2,6,23,.75);
+  border-bottom:1px solid rgba(56,189,248,.25);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:18px 60px;
+}
+header h1{color:#38bdf8;font-size:22px}
+nav a{
+  color:#e5e7eb;
+  margin-left:28px;
+  text-decoration:none;
+  position:relative;
+  font-weight:500;
+}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:#38bdf8;transition:.3s
+}
+nav a:hover{color:#38bdf8}
+nav a:hover::after{width:100%}
+
+/* ===== Hero Section ===== */
+.hero{
+  height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 20px;
+}
+.hero h2{
+  font-size:56px;
+  color:#38bdf8;
+  margin-bottom:18px;
+  animation:fadeDown 1.2s ease;
+}
+.hero p{max-width:700px;margin:auto;animation:fadeUp 1.5s ease}
+.btn{
+  margin-top:28px;
+  display:inline-block;
+  padding:14px 34px;
+  border-radius:12px;
+  background:#38bdf8;
+  color:#020617;
+  font-weight:600;
+  text-decoration:none;
+  box-shadow:0 0 25px rgba(56,189,248,.7);
+  transition:.3s;
+}
+.btn:hover{transform:translateY(-5px);box-shadow:0 0 40px rgba(56,189,248,1)}
+
+@keyframes fadeDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1}}
+
+/* ===== Sections ===== */
+section{padding:80px 60px}
+h2.section-title{
+  color:#38bdf8;
+  margin-bottom:40px;
+  font-size:34px;
+  text-align:center;
+}
+
+/* ===== Cards ===== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:28px;
+}
+.card{
+  background:rgba(15,23,42,.65);
+  border:1px solid rgba(56,189,248,.25);
+  border-radius:18px;
+  padding:28px;
+  backdrop-filter:blur(10px);
+  transition:.4s;
+  transform:translateY(40px);
+  opacity:0;
+}
+.card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 0 35px rgba(56,189,248,.35);
+}
+.show{transform:translateY(0);opacity:1}
+
+/* ===== Footer ===== */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#020617;
+  color:#94a3b8;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Dharaneesh R C</h1>
+<nav>
+<a href="#about">About</a>
+<a href="#learning">Learning</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Professional Portfolio</h2>
+<p>Computer Science Engineering student focused on Web Development, Artificial Intelligence, and building impactful software solutions through continuous active learning.</p>
+<a href="#contact" class="btn">Hire Me</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">Personal Profile</h2>
+<div class="grid">
+<div class="card">
+<p><strong>B.E – Computer Science and Engineering</strong></p>
+<p>M. Kumarasamy College of Engineering</p>
+<p>3rd Year • Namakkal, Tamil Nadu</p>
+<p>Email: rcdharaneesh06@gmail.com</p>
+<p>Phone: +91 9043642175</p>
+</div>
+</div>
+</section>
+
+<section id="learning">
+<h2 class="section-title">Active Learning</h2>
+<div class="grid">
+<div class="card"><h3>Workshops</h3><p>Power BI</p></div>
+<div class="card"><h3>Certifications</h3><p>Java, Python, DBMS, MySQL</p></div>
+<div class="card"><h3>Internships</h3><p>Infosys Springboard, Developers Arena, Inter Deccan</p></div>
+<div class="card"><h3>Leadership</h3><p>Cultural Event Coordinator</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="grid">
+<div class="card"><h3>Expense Tracker</h3><p>Business finance manager using PHP & SQL.</p></div>
+<div class="card"><h3>Tourist Safety System</h3><p>Explainable AI safety platform.</p></div>
+<div class="card"><h3>AI Traffic Signal</h3><p>Dynamic traffic control system.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills & Tools</h2>
+<div class="grid">
+<div class="card"><h3>Languages</h3><p>C++, Java, Python, PHP</p></div>
+<div class="card"><h3>Technologies</h3><p>Web Development, DBMS, Problem Solving</p></div>
+<div class="card"><h3>Tools</h3><p>VS Code, IntelliJ, GitHub, MySQL</p></div>
+<div class="card"><h3>AI Tools</h3><p>Google Colab, Jupyter</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="grid">
+<div class="card">
+<p>Email: rcdharaneesh06@gmail.com</p>
+<p>Phone: +91 9043642175</p>
+<p>Publications: Conference & IEEE Paper (Applied)</p>
+<p>Sports: Kabaddi, Volleyball, Kho Kho, Athletics</p>
+<p>Artist: Pencil Art</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Dharaneesh R C | Professional Animated Portfolio</p>
+</footer>
+
+<script>
+// Scroll reveal animation
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show')}})
+},{threshold:.15});
+document.querySelectorAll('.card').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
